@@ -1,0 +1,4 @@
+/backend/server/node_modules
+/frontend/node_modules
+/backend/server/.env
+text.js
